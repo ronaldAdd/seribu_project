@@ -1,0 +1,10 @@
+const CHUNK_PUBLIC_PATH = "server/pages/login.js";
+const runtime = require("../chunks/ssr/[turbopack]_runtime.js");
+runtime.loadChunk("server/chunks/ssr/node_modules_bf671b14._.js");
+runtime.loadChunk("server/chunks/ssr/[root-of-the-server]__97e6054d._.js");
+runtime.loadChunk("server/chunks/ssr/[externals]_bootstrap_dist_js_bootstrap_bundle_min_0d55a2c7.js");
+runtime.loadChunk("server/chunks/ssr/node_modules_3d826c06._.js");
+runtime.loadChunk("server/chunks/ssr/[root-of-the-server]__0a4a9c31._.js");
+runtime.loadChunk("server/chunks/ssr/[root-of-the-server]__1c28e925._.js");
+runtime.getOrInstantiateRuntimeModule("[project]/node_modules/next/dist/esm/build/templates/pages.js { INNER_PAGE => \"[project]/pages/login.js [ssr] (ecmascript)\", INNER_DOCUMENT => \"[project]/node_modules/next/document.js [ssr] (ecmascript)\", INNER_APP => \"[project]/pages/_app.js [ssr] (ecmascript)\" } [ssr] (ecmascript)", CHUNK_PUBLIC_PATH);
+module.exports = runtime.getOrInstantiateRuntimeModule("[project]/node_modules/next/dist/esm/build/templates/pages.js { INNER_PAGE => \"[project]/pages/login.js [ssr] (ecmascript)\", INNER_DOCUMENT => \"[project]/node_modules/next/document.js [ssr] (ecmascript)\", INNER_APP => \"[project]/pages/_app.js [ssr] (ecmascript)\" } [ssr] (ecmascript)", CHUNK_PUBLIC_PATH).exports;
